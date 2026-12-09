@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{DFD37D5A-5827-5937-A45D-7FF9B47B04D3}
 AppName=Retrace
 AppVersion={#AppVersion}
 AppVerName=Retrace {#AppVersion}
